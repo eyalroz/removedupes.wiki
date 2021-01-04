@@ -34,8 +34,8 @@ In one of three ways:
 ### "Which mail client applications are supported?"
 
 * **Thunderbird**: guaranteed to be supported (see also below).
-* **Seamonkey**: kind-of supported. That is, work was been done to support Seamonkey, and the extension was verified to work with Seamonkey - but the last time I tested it with a Seamonkey release was several years ago. Hopefully nothing has been broken.
-* **Postbox**: not supported, by I might work on it for pay if someone is interested.
+* **Seamonkey**: Used to be supported - but only up to 0.4.x releases. Version 0.5 no longer Supports Seamonkey.
+* **Postbox**: not supported.
 
 ### "Is the extension compatible with my version of Thunderbird?"
 
